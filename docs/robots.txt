@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pw7rvv949g-cloud.github.io/daily-digest-usa/sitemap.xml
